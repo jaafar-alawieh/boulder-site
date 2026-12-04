@@ -1,0 +1,92 @@
+/*
+ * Boulder — privacy and support pages.
+ * No scripts, no fonts, no analytics. These pages are static text.
+ */
+
+:root {
+  color-scheme: light dark;
+  --ink: #1b1b1f;
+  --muted: #5c5c66;
+  --paper: #fbfaf8;
+  --rule: #dcd8d0;
+  --accent: #6b4f2a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #ececef;
+    --muted: #a0a0aa;
+    --paper: #16161a;
+    --rule: #303038;
+    --accent: #d8b98c;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 6rem;
+  max-width: 42rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 ui-serif, Georgia, "Times New Roman", serif;
+}
+
+header.site {
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+header.site nav {
+  font: 500 0.875rem/1.4 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+header.site nav a { margin-right: 1.25rem; }
+
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin: 0 0 0.35rem;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin: 2.5rem 0 0.6rem;
+  letter-spacing: -0.005em;
+}
+
+p, li { color: var(--ink); }
+
+.sub {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+
+ul { padding-left: 1.25rem; }
+li { margin: 0.4rem 0; }
+
+dl { margin: 1.5rem 0; }
+dt {
+  font: 600 0.8125rem/1.4 ui-sans-serif, system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-top: 1.35rem;
+}
+dd { margin: 0.25rem 0 0; }
+
+footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 4rem;
+  padding-top: 1rem;
+  font: 400 0.85rem/1.5 ui-sans-serif, system-ui, sans-serif;
+  color: var(--muted);
+}
