@@ -3,57 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boulder — Support</title>
-<meta name="description" content="Help with Boulder, the offline workout log for iOS: backups, moving devices, lost data, and reporting problems.">
+<title>Boulder support</title>
+<meta name="description" content="Support for Boulder: backups, moving to a new device, subscriptions and contact.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site">
-  <nav><a href="index.html">Boulder</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  <nav><a href="index.html">Boulder</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav>
 </header>
 
 <h1>Support</h1>
-<p class="sub">Boulder is a one-person project. Email reaches the developer directly.</p>
+<p class="sub">Boulder for iPhone and iPad.</p>
 
-<dl>
-  <dt>Contact</dt>
-  <dd><a href="mailto:jaafar.a.acc@gmail.com">jaafar.a.acc@gmail.com</a></dd>
-  <dt>Response time</dt>
-  <dd>Usually within a few days. Include your iOS version, device model, and the steps that led to the problem.</dd>
-</dl>
+<p>Write to <a href="mailto:jaafar.a.acc@gmail.com">jaafar.a.acc@gmail.com</a> for anything that is not answered below. If you are reporting a problem, say which device and iOS version you use, what you were doing, and what you expected to happen. Do not send a backup file unless it is needed and you are comfortable sharing it.</p>
 
-<h2>Where is my data?</h2>
-<p>On your device, in the app's own storage. Boulder has no account, no cloud, and no sync, so there is no copy anywhere else and nothing to sign in to.</p>
+<h2>Where my data lives</h2>
+<p>Everything you enter stays in the app on your device. There is no account and no Boulder server, so there is nothing for us to look up on your behalf and no server-side copy to restore.</p>
 
-<h2>How do I back up?</h2>
-<p>Open <strong>More → Backup</strong> (or the backup entry in Settings) and export a backup file. Save it somewhere you trust: iCloud Drive, your computer, or another drive. Include attachments if you want photos and files inside the archive.</p>
-<p>An export is the only copy that survives a lost or wiped phone. Do it after logging anything you would hate to re-enter.</p>
+<h2>Backups</h2>
+<p>Open Settings, then Backup, and create a backup file. Save it outside the app, for example to Files, iCloud Drive or a computer. You can also point Boulder at a WebDAV folder you control and it will upload the backup there. To restore, open Settings, then Backup, choose Restore from file, and pick the backup you saved. Restoring replaces what is in the app, so create a fresh backup first if you are unsure.</p>
 
-<h2>How do I move to a new phone?</h2>
-<ol>
-  <li>On the old phone, export a full backup with attachments.</li>
-  <li>Put the file where the new phone can reach it.</li>
-  <li>Install Boulder on the new phone and import the backup.</li>
-  <li>Check that your history, programs, and photos arrived before erasing the old device.</li>
-</ol>
+<h2>Moving to a new device</h2>
+<p>Create a backup on the old device and save it somewhere the new device can reach, such as iCloud Drive. Install Boulder on the new device and restore that file. Attachments are included only if they were part of the export you created.</p>
 
-<h2>I lost data. Can it be recovered?</h2>
-<p>Only from a backup you exported. Because nothing is stored off-device, a deleted workout or an uninstalled app leaves no server-side copy to restore from. Exporting regularly is the whole safety net.</p>
+<h2>Subscription</h2>
+<p>Boulder can be used for an introductory period without payment. After that the app requires an annual subscription, which is processed by Apple. Manage or cancel it in iOS Settings, tap your name, then Subscriptions. Deleting the app does not cancel a subscription, and cancelling does not restore data that was deleted.</p>
 
-<h2>What can I import?</h2>
-<p>Boulder's own backup files, its older database format for migrations, queue files, templates, and comma-separated workout data. Imports are previewed before they touch your history.</p>
+<h2>Restoring a purchase</h2>
+<p>If you reinstall the app or set up a new device with the same Apple ID, open the subscription screen and choose the restore option. Apple ties the purchase to your Apple ID, not to a Boulder account.</p>
 
-<h2>The rest timer does not appear on the lock screen</h2>
-<p>The countdown uses a Live Activity, which needs Live Activities enabled for Boulder in iOS Settings, and it does not appear on the Simulator. In-app, the timer runs either way.</p>
+<h2>Deleting your data</h2>
+<p>Individual workouts, exercises and attachments can be deleted inside the app. Deleting the app from the device removes its database, its attachments and the backup credentials it stored. Any backup file you created elsewhere remains until you delete it there.</p>
 
-<h2>Why is there no sync or account?</h2>
-<p>By design. No backend means nothing to breach, nothing to subscribe to, and the app works in a basement gym with no signal.</p>
-
-<h2>Reporting a bug or asking for a feature</h2>
-<p>Email the address above. For bugs, the most useful report is: what you did, what you expected, what happened, and whether a backup and restore reproduces it. For features, describe the workout situation the app handles badly — that is more useful than a proposed screen.</p>
+<h2>Requirements</h2>
+<p>Boulder runs on iPhone and iPad with iOS 16.1 or later. It works without a network connection. A network is needed only for a WebDAV backup folder.</p>
 
 <footer>
-  <p>Boulder — offline workout log for iOS. <a href="privacy.html">Privacy policy</a>.</p>
+  <p>Boulder, a workout log for iPhone and iPad. <a href="privacy.html">Privacy</a> and <a href="terms.html">Terms</a>.</p>
 </footer>
 </body>
 </html>

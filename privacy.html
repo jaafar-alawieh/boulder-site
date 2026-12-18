@@ -3,55 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boulder — Privacy Policy</title>
-<meta name="description" content="Boulder is an offline workout log. It collects nothing and sends nothing off your device.">
+<title>Boulder privacy policy</title>
+<meta name="description" content="What Boulder stores on your device, what it sends and when, and what it never collects.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site">
-  <nav><a href="index.html">Boulder</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+  <nav><a href="index.html">Boulder</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a></nav>
 </header>
 
-<h1>Privacy Policy</h1>
-<p class="sub">Effective 4 December 2026. Applies to Boulder on iOS.</p>
+<h1>Privacy policy</h1>
+<p class="sub">Effective 18 December 2026. Applies to Boulder for iPhone and iPad.</p>
 
-<p>Boulder is an offline workout log. There is no account, no server, and no sync. Nothing you enter is sent to the developer or to anyone else, because the app has no network code to send it with.</p>
+<p>Boulder is a workout log that keeps your training data on your device. It has no user accounts and no Boulder server. The only time it sends anything over the network is when you set up a backup folder on a server you choose, and then it sends only the backup files you asked for.</p>
 
-<h2>What the app stores, and where</h2>
-<p>Everything you enter — workouts, exercises, sets, notes, programs, queues, templates, settings, and any photos or attachments you add — is written to a database inside the app's own storage on your device. It leaves that storage only when you tell it to.</p>
+<h2>What the app stores on your device</h2>
+<p>Workouts, exercises, sets, notes, programs, queues, templates, progression settings and your preferences are written to a database inside the app's own storage. Photos, files and links you attach to a workout are stored the same way.</p>
+<p>If you set up a WebDAV backup folder, the server address, your username and your password are stored in the iOS Keychain, which is the system store for credentials. Backup files you create are written to the folder you chose.</p>
+
+<h2>When data leaves your device</h2>
+<ul>
+  <li><strong>Backups you start.</strong> If you configure a WebDAV folder, the app uploads the backup file you create or schedule to that address, authenticating with the credentials you entered. The server is yours, and its operator's privacy practices apply to it.</li>
+  <li><strong>Exports you start.</strong> Backup, queue and template files are written to a location you pick in the system file picker. Where that file goes afterwards depends on the place you picked, such as iCloud Drive or another provider.</li>
+  <li><strong>Links you open.</strong> If you save a link and open it, the address is handed to your browser and the destination site's own policy applies.</li>
+  <li><strong>Purchases.</strong> Subscriptions are processed by Apple through your App Store account. Apple handles your payment details. Boulder asks the system whether a valid subscription exists and does not see or store your payment information.</li>
+</ul>
 
 <h2>What is not collected</h2>
 <ul>
-  <li>No name, email address, or account of any kind.</li>
-  <li>No analytics, telemetry, crash reporting, or advertising identifiers.</li>
-  <li>No third-party SDKs. The app links only Apple system frameworks.</li>
-  <li>No location, contacts, health data, or advertising data.</li>
-  <li>No server that could receive any of the above.</li>
+  <li>No name, email address, phone number or user account.</li>
+  <li>No analytics, telemetry, advertising identifiers or cross-app tracking.</li>
+  <li>No advertising and no advertising SDKs.</li>
+  <li>No location, contacts or health data from Apple Health.</li>
+  <li>No third-party analytics or crash reporting services.</li>
 </ul>
 
-<h2>Exports and backups</h2>
-<p>Boulder can write backup, queue, and template files. Those are created in a location you choose through the system file picker, and they contain exactly what you exported — workout history, settings, and any attachments you included. Once you export a file, its protection is up to wherever you put it: iCloud Drive, a USB drive, or an email draft.</p>
+<h2>Permissions the app asks for</h2>
+<ul>
+  <li><strong>Photos and files</strong>, only when you attach a photo or pick a file.</li>
+  <li><strong>Notifications</strong>, only if you turn on rest timer alerts.</li>
+  <li><strong>Network access</strong>, only for a backup folder you configured.</li>
+</ul>
 
-<h2>Links and attachments</h2>
-<p>If you save a link to a queue item or attachment, the app stores the URL as text. Opening it hands the address to your browser, and the destination site's own privacy policy applies from that point.</p>
+<h2>Diagnostics</h2>
+<p>Boulder records the crash and performance reports iOS makes available to apps, and the previous session's exit information, so a problem can be understood on the device. These records stay inside the app. You can share a diagnostic report yourself from the app's About screen using the system share sheet, and nothing is sent until you do that. Separately, iOS may send crash information to Apple according to your device settings. That collection is Apple's and is covered by Apple's privacy policy.</p>
 
-<h2>System diagnostics</h2>
-<p>Boulder records the crash and performance reports that iOS offers to apps, so a problem can be diagnosed on the device itself. These reports stay in the app's storage and are not transmitted by Boulder. Separately, iOS may send crash data to Apple according to your device settings; that is Apple's collection, governed by Apple's privacy policy, not this one.</p>
-
-<h2>Data deletion</h2>
-<p>Because nothing is held anywhere else, deleting the app deletes your data. In-app deletion of individual workouts, exercises, or attachments is immediate and permanent. There is no copy for the developer to remove, and no request to file.</p>
+<h2>Keeping and deleting your data</h2>
+<p>Your data stays until you delete it. Workouts, exercises and attachments can be deleted in the app, and deleting the app removes the database, the attachments and the stored backup credentials from your device. Backups you already wrote elsewhere, including on a WebDAV server, are yours to delete on that server.</p>
 
 <h2>Children</h2>
-<p>Boulder collects no personal information from anyone, including children. It has no advertising, no purchases, and no user-generated content that is shared with others.</p>
+<p>Boulder has no accounts, no advertising and no social features, and it collects no personal information from anyone, including children.</p>
 
-<h2>Changes</h2>
-<p>If a future version ever stores data anywhere other than your device, this page will be updated before that version ships, and the effective date above will change.</p>
+<h2>Changes to this policy</h2>
+<p>If a future version starts handling data differently, for example by adding a sync service, this page will describe it before that version ships and the effective date will change.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:jaafar.a.acc@gmail.com">jaafar.a.acc@gmail.com</a>. See also <a href="support.html">Support</a>.</p>
 
 <footer>
-  <p>Boulder — offline workout log for iOS.</p>
+  <p>Boulder, a workout log for iPhone and iPad.</p>
 </footer>
 </body>
 </html>
